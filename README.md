@@ -26,19 +26,9 @@ I enjoy diving deep into <strong>mathematics</strong> and <strong>physics</stron
 <!-- Stats -->
 <h2>📊 GitHub Stats</h2>
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-stats-extended.vercel.app/api?username=MohamedAli1937&show_icons=true&rank_icon=github&bg_color=0F172A&title_color=F5B041&icon_color=F5B041&text_color=F8FAFC&ring_color=F5B041" />
-    </td>
-    <td>
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohamedAli1937&layout=compact&bg_color=0F172A&title_color=F5B041&text_color=F8FAFC" />
-    </td>
-    <td>
-      <img src="https://streak-stats.demolab.com?user=MohamedAli1937&theme=dark&background=0F172A&ring=F5B041&fire=F5B041&currStreakLabel=F8FAFC" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=MohamedAli1937&show_icons=true&rank_icon=github&bg_color=0F172A&title_color=F5B041&icon_color=F5B041&text_color=F8FAFC&ring_color=F5B041" width="420"/>
+</p>
 
 <p align="center">
   <img src="https://gitshine.com/card/MohamedAli1937?theme=night" width="800"/>
